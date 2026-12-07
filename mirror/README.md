@@ -1,6 +1,6 @@
 # Substack mirror: https://engineeringgenerosity.substack.com
 
-Generated at: 2026-11-30T22:37:15Z
+Generated at: 2026-12-07T22:52:58Z
 
 Posts mirrored: 98
 
